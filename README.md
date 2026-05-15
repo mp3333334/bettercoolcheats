@@ -1,0 +1,2 @@
+# bettercoolcheats
+alr nice
